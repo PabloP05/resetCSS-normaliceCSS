@@ -1,0 +1,13 @@
+/*resetea a 0 los valores */
+*{
+    margin: 0;
+    padding: 0;
+}
+/*resetea las funetes por defecto del body*/
+body{
+    font-family: 'Courier New', Courier, monospace;
+}
+/*utiliza el estilo de la lista a none para formatear*/
+ul,ol{
+    list-style: none;
+}

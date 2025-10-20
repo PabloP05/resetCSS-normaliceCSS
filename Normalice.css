@@ -1,0 +1,29 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+input[type="text"]{
+    border: none;
+    border-bottom: 1px solid black;
+    width: 150px;
+    outline: none;
+    font-family: Michroma;
+}
+
+
+/*aplico un estilo por defecto a todos mis formulario*/
+form{
+    margin: auto;
+    text-align: center;
+    border: 1px solid black;
+    height: 400px;
+    width: 300px;
+    border-radius: 10px;
+    margin-top: 50px;
+    transition: transform 0.5s ease;
+}
+form:hover{
+    transform: scale(1.2);
+
+}
